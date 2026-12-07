@@ -1,0 +1,25 @@
+# FreeBSD-16-CURRENT Wayland
+
+# start w / FreeBSD-16.0-CURRENT-amd64-*-mini-memstick.img.xz
+
+default install using auto UFS/ZFS
+
+# pkg install wayland drm-kmod doas cpu-microcode-amd mksh pipewire
+
+# echo permit persist :wheel > /usr/local/etc/doas.conf
+# pw usermod user -G wheel,video,audio or use installer at user create
+logout
+
+****
+as user
+$ chsh /usr/local/bin/mksh
+$ doas pkg install  chromium neovim mc mpv yt-dlp mpg123 gh
+liberation-fonts-ttf freecolor fastfetch wl-clipboard nerd-fonts
+
+$ mkdir ~/Source & cd Source
+$ git clone https://github.com/ChefIronBelly/FreeBSD-Wayland.git
+$ cp user files and root files from /boot /etc /home/.config to system
+
+$ doas mkdir /mnt/usb
+
+# 261207
