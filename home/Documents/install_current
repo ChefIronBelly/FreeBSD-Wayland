@@ -5,7 +5,7 @@
 default install using auto UFS/ZFS
 
 # pkg install wayland drm-kmod libXft xrdb xset xsetroot doas
-cpu-microcode-amd mksh pipewire
+cpu-microcode-amd mksh pipewire seatd
 
 # echo permit persist :wheel > /usr/local/etc/doas.conf
 # pw usermod user -G wheel,video,audio or use installer at user create
