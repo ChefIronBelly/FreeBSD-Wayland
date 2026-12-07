@@ -14,8 +14,9 @@ logout
 ****
 as user
 $ chsh /usr/local/bin/mksh
-$ doas pkg install  chromium neovim mc mpv yt-dlp mpg123 gh
-liberation-fonts-ttf freecolor fastfetch wl-clipboard nerd-fonts
+$ doas pkg install  sway wmenu foot swaylock swaymsg mako grim slurp
+chromium neovim mc mpv yt-dlp mpg123 gh liberation-fonts-ttf freecolor 
+fastfetch wl-clipboard nerd-fonts
 
 $ mkdir ~/Source & cd Source
 $ git clone https://github.com/ChefIronBelly/FreeBSD-Wayland.git
