@@ -43,7 +43,6 @@ ffnvcodec-headers-13.0.19.0    FFmpeg version of Nvidia Codec SDK headers
 fftw3-3.3.11                   Fast C routines to compute the Discrete Fourier Transform
 fftw3-float-3.3.11             Fast Discrete Fourier Transform (Single Precision C Routines)
 flac-1.5.0_1,1                 Free lossless audio codec
-fluidsynth-2.6.2_1             Real-time software synthesizer based on the SoundFont 2 specifications
 fontconfig-2.18.4,1            XML-based font configuration API for X Windows
 foot-1.28.0                    Fast, lightweight and minimalistic Wayland terminal emulator
 freecolor-0.9.3_1              Displays free memory as a bargraph
@@ -76,7 +75,6 @@ gstreamer1-plugins-gl-1.28.9   GStreamer GL graphics plugin
 gtk-update-icon-cache-3.24.42  Gtk-update-icon-cache utility from the Gtk+ toolkit
 gtk3-3.24.52_1                 Graphical UI toolkit (GTK3 library)
 gtk4-4.22.5_1                  Gimp Toolkit for X11 GUI (current stable version)
-gzdoom-4.7.1_8                 GL-enhanced source port for Doom-engine games
 harfbuzz-15.2.0_1              OpenType text shaping engine
 harfbuzz-icu-15.2.0            Harfbuzz ICU support
 hicolor-icon-theme-0.18        High-color icon theme shell from the FreeDesktop project
@@ -143,7 +141,6 @@ libffi-3.8.2                   Foreign Function Interface
 libfontenc-1.1.10              The fontenc Library
 libgcrypt-1.12.4_1             General purpose cryptographic library based on the code from GnuPG
 libglvnd-1.7.0                 GL Vendor-Neutral Dispatch library
-libgme-0.6.6                   Collection of video game music emulators
 libgpg-error-1.61_1            Common error values for all GnuPG components
 libgudev-237                   GObject bindings for libudev
 libgusb-0.4.9_1                GUsb is a GObject wrapper for libusb1
@@ -326,19 +323,13 @@ wl-clipboard-2.3.0             Command-line copy/paste utilities for Wayland
 wlroots020-0.20.2_1            Modular Wayland compositor library (current 0.20.* series)
 wmenu-0.2.0                    Efficient dynamic menu for Wayland
 x265-4.3_1                     H.265/High Efficiency Video Coding (HEVC) format
-xauth-1.1.5                    X authority file utility
-xbitmaps-1.1.4                 X.Org bitmaps data
 xcb-util-0.4.1,1               Module with libxcb/libX11 extension/replacement libraries
 xcb-util-errors-1.0.1          Pretty-print XCB codes
 xcb-util-renderutil-0.3.10     Convenience functions for the Render extension
 xcb-util-wm-0.4.2              Framework for window manager implementation
 xdg-utils-1.2.1_1              Tools to allow all applications to integrate with the free desktop
-xf86-input-libinput-1.5.0      X.Org libinput input driver
-xf86-video-vesa-2.6.0          X.Org vesa display driver
-xinit-1.4.4,1                  X Window System initializer
 xkbcomp-1.5.0                  XKB keyboard description compiler
 xkeyboard-config-2.49          X Keyboard Configuration Database
-xorg-server-21.1.26_1,1        X.Org X server and related programs
 xorgproto-2026.1               X Window System unified protocol definitions
 xprop-1.2.8                    Property displayer for X
 xrdb-1.2.3                     X server resource database utility
@@ -348,5 +339,4 @@ xxhash-0.8.4                   Extremely fast non-cryptographic hash algorithm
 yt-dlp-2026.10.26              Command-line program for downloading videos from various platforms
 yyjson-0.13.0                  Fastest JSON library in C
 zip-3.0_7                      Create/update ZIP files compatible with PKZIP
-zmusic-1.1.12_2                GZDoom's music system as a standalone library
 zstd-1.5.7_3                   Fast real-time compression algorithm
