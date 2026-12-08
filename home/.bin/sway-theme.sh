@@ -52,6 +52,7 @@ client.background       #$bg
 # Unified swaybar (remove any bar { ... } block from ~/.config/sway/config)
 bar {
     position top
+    pango_markup enabled
     status_command ~/.bin/sway-status.sh
 
     colors {
@@ -59,7 +60,7 @@ bar {
         statusline         #$fg
         separator          #$border_dim
 
-        focused_workspace  #$c4 #$c4 #$bg
+        focused_workspace  #$c5 #$c5 #$bg
         active_workspace   #$border_dim #$bg_alt #$fg_bright
         inactive_workspace #$border_dim #$bg_alt #$fg_bright
         urgent_workspace   #$urgent #$urgent #$fg_bright
