@@ -63,9 +63,9 @@ exec swayidle -w \
 # You can also configure each device individually.
 # Read `man 5 sway-input` for more information about this section.
 
-	default_border pixel 2
-	default_floating_border pixel 2
-	hide_edge_borders --i3 smart
+#	default_border pixel 2
+#	default_floating_border pixel 2
+#	hide_edge_borders --i3 smart
 	
 ### Key bindings
 #
