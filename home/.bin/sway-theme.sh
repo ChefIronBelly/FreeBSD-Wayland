@@ -59,9 +59,9 @@ bar {
         statusline         #$fg
         separator          #$border_dim
 
-        focused_workspace  #$accent #$bg_sel #$fg_bright
+        focused_workspace  #$c4 #$c4 #$bg
         active_workspace   #$border_dim #$bg_alt #$fg_bright
-        inactive_workspace #$bg #$bg #$fg
+        inactive_workspace #$border_dim #$bg_alt #$fg_bright
         urgent_workspace   #$urgent #$urgent #$fg_bright
         binding_mode       #$warn #$warn #$bg
     }
